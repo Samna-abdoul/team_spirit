@@ -1,0 +1,102 @@
+[
+  {
+    "year": 2006,
+    "title": "Le premier vaccin contre un cancer",
+    "icon": "💉",
+    "question": "En 2006, un vaccin protège enfin contre un virus qui cause un cancer. Comment s'appelle ce virus (3 lettres) ?",
+    "answers": ["hpv", "papillomavirus", "papillomavirus humain", "papilloma"],
+    "rejects": ["vih", "covid", "grippe"],
+    "hint": "Papilloma… en trois lettres : H, P, …",
+    "fact": "Le vaccin contre le HPV protège contre la plupart des cancers du col de l'utérus."
+  },
+  {
+    "year": 2007,
+    "title": "La fibre arrive dans les maisons",
+    "icon": "💡",
+    "question": "En 2007, Internet arrive dans les maisons par un fil de verre plus fin qu'un cheveu. Comment s'appelle-t-il ?",
+    "answers": ["fibre", "fibre optique", "la fibre", "ftth"],
+    "rejects": ["cuivre", "adsl", "cable"],
+    "hint": "On dit « la f… optique ».",
+    "fact": "Un seul fil de fibre peut transporter des milliers de films en même temps."
+  },
+  {
+    "year": 2012,
+    "title": "La particule qui donne la masse",
+    "icon": "⚛️",
+    "question": "En 2012, le CERN découvre la particule qui explique pourquoi la matière a une masse. Le boson de… ?",
+    "answers": ["higgs", "boson de higgs", "le boson de higgs"],
+    "rejects": ["einstein", "newton"],
+    "hint": "Le nom d'un physicien britannique : Peter H…",
+    "fact": "Peter Higgs avait prédit cette particule 48 ans plus tôt."
+  },
+  {
+    "year": 2015,
+    "title": "L'espace-temps vibre",
+    "icon": "🌊",
+    "question": "En 2015, LIGO capte des ondes venues de deux trous noirs, prédites par Einstein. Ce sont des ondes… ?",
+    "answers": ["gravitationnelles", "ondes gravitationnelles", "gravitationnelle"],
+    "rejects": ["radio", "sonores", "electromagnetiques"],
+    "hint": "Elles viennent de la gravité (g…).",
+    "fact": "Le signal avait voyagé 1,3 milliard d'années avant d'arriver sur Terre."
+  },
+  {
+    "year": 2019,
+    "title": "La première photo d'un trou noir",
+    "icon": "📷",
+    "question": "En 2019, des télescopes du monde entier photographient pour la première fois… un trou quoi ?",
+    "answers": ["noir", "trou noir", "un trou noir"],
+    "rejects": ["blanc", "de ver"],
+    "hint": "Il avale même la lumière : il est tout n…",
+    "fact": "Ce trou noir pèse 6,5 milliards de fois le Soleil."
+  },
+  {
+    "year": 2021,
+    "title": "Un vaccin pour les enfants d'Afrique",
+    "icon": "🦟",
+    "question": "En 2021, l'OMS recommande le premier vaccin contre une maladie transmise par les moustiques. Laquelle ?",
+    "answers": ["paludisme", "malaria", "le paludisme"],
+    "rejects": ["covid", "grippe", "rougeole"],
+    "hint": "On l'appelle aussi « malaria ».",
+    "fact": "Le paludisme tuait encore un enfant presque chaque minute."
+  },
+  {
+    "year": 2026,
+    "title": "La 20e Nuit de l'Info",
+    "icon": "🌙",
+    "question": "En 2026, des milliers d'étudiants codent jusqu'au lever du soleil pour la 20e fois. Quel est cet événement ?",
+    "answers": ["nuit de l info", "la nuit de l info", "nuit de linfo", "ndi"],
+    "rejects": ["hackathon", "jour de l info"],
+    "hint": "Elle se passe… la nuit !",
+    "fact": "La toute première Nuit de l'Info a eu lieu en 2007."
+  },
+  {
+    "year": 2030,
+    "title": "Toutes les écoles connectées",
+    "icon": "🏫",
+    "question": "Futur possible, 2030 : toutes les écoles du monde sont reliées au réseau. Lequel ?",
+    "answers": ["internet", "le web", "web", "reseau internet"],
+    "rejects": ["telephone", "radio"],
+    "hint": "Vous l'utilisez en ce moment même (I…).",
+    "fact": "C'est l'objectif réel de l'initiative Giga (UNICEF et UIT)."
+  },
+  {
+    "year": 2040,
+    "title": "Une petite étoile sur Terre",
+    "icon": "☀️",
+    "question": "Futur possible, 2040 : on produit de l'électricité comme le Soleil, en collant des atomes. C'est la… ?",
+    "answers": ["fusion", "fusion nucleaire", "la fusion"],
+    "rejects": ["fission", "charbon", "petrole"],
+    "hint": "Le contraire de la fission (f…).",
+    "fact": "Le réacteur international ITER est en construction en France."
+  },
+  {
+    "year": 2046,
+    "title": "Le musée ouvert à tous",
+    "icon": "🏛️",
+    "question": "2046 : le savoir est expliqué simplement à tous. Dans quel lieu sommes-nous en ce moment ?",
+    "answers": ["musee", "le musee", "musee des reussites", "un musee"],
+    "rejects": ["ecole", "bibliotheque"],
+    "hint": "Un lieu avec des œuvres et des salles (m…).",
+    "fact": "Bravo, tu as grimpé tout le musée des réussites de l'Humanité !"
+  }
+]

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Démo — Musée des réussites de l'Humanité + Pingu</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 16px 28px; background: #0f172a; color: #fff; }
+    header h1 { margin: 0; font-size: 20px; }
+    #pingu-icon { all: unset; cursor: pointer; font-size: 30px; padding: 6px 10px; border-radius: 12px; background: #1e293b; transition: transform .2s; }
+    #pingu-icon:hover { transform: scale(1.12) rotate(-6deg); }
+    main { max-width: 900px; margin: 0 auto; padding: 32px 20px 80px; }
+    .intro { font-size: 17px; line-height: 1.6; }
+    .timeline { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; margin-top: 28px; }
+    .card { background: #fff; border-radius: 14px; padding: 16px; box-shadow: 0 4px 16px #0f172a14; }
+    .card h3 { margin: 0 0 6px; color: #2563eb; }
+    .card p { margin: 0; }
+    button.cta { margin-top: 26px; padding: 12px 18px; border: 0; border-radius: 10px; background: #2563eb; color: #fff; font-weight: 700; }
+    footer { text-align: center; padding: 30px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏛️ Musée des réussites de l'Humanité (2006 – 2046)</h1>
+    <button id="pingu-icon" title="Jouer avec Pingu">🐧</button>
+  </header>
+  <main>
+    <p class="intro">Page de démonstration qui imite l'application principale. Clique sur le pingouin en haut à droite : le jeu s'ouvre <strong>sur cette même page</strong>, sans changement d'URL.</p>
+    <div class="timeline">
+      <article class="card"><h3>2006</h3><p>Pluton devient une planète naine.</p></article>
+      <article class="card"><h3>2007</h3><p>Le smartphone tactile arrive dans nos poches.</p></article>
+      <article class="card"><h3>2008</h3><p>Le livre blanc de Bitcoin est publié.</p></article>
+      <article class="card"><h3>2012</h3><p>Le boson de Higgs est observé au CERN.</p></article>
+      <article class="card"><h3>2019</h3><p>Première image d'un trou noir.</p></article>
+      <article class="card"><h3>2021</h3><p>Lancement du télescope James Webb.</p></article>
+      <article class="card"><h3>2022</h3><p>Première ignition par fusion au NIF.</p></article>
+      <article class="card"><h3>2046</h3><p>Et après ? À vous d'écrire la suite…</p></article>
+    </div>
+    <button class="cta" type="button">Explorer les années</button>
+  </main>
+  <footer>Nuit de l'Info 2026 — démo d'intégration du défi KPS</footer>
+
+  <!-- ⬇️ La seule ligne à ajouter dans l'application principale -->
+  <script src="/widget/pingu-game.js" data-trigger="#pingu-icon"></script>
+</body>
+</html>

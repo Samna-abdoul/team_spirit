@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 100%;
+  }
+  /* Mode « texte agrandi » (personnes âgées, malvoyants) */
+  html.texte-grand {
+    font-size: 115%;
+  }
+  body {
+    @apply bg-nuit font-sans text-ivoire antialiased;
+    /* Un halo doux, comme l'éclairage d'une salle de musée */
+    /* Un fond « bleu ardoise » plus doux, pour passer sans choc vers le jeu Pingu (plus clair) */
+    background-image: radial-gradient(ellipse 70% 55% at 30% 15%, rgba(212, 168, 75, 0.14), transparent 70%),
+      radial-gradient(ellipse 70% 60% at 85% 95%, rgba(245, 239, 227, 0.1), transparent 70%);
+    background-attachment: fixed;
+  }
+  /* Arabe : polices adaptées, un peu plus grandes */
+  html[lang='ar'] body {
+    font-family: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+    font-size: 1.04rem;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-laiton;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-plein {
+    @apply btn bg-laiton text-nuit shadow-[0_8px_24px_-10px_rgba(212,168,75,0.8)] hover:bg-ivoire;
+  }
+  .btn-contour {
+    @apply btn border border-ivoire/20 text-ivoire hover:border-laiton hover:text-laiton;
+  }
+  .carte {
+    @apply rounded-3xl border border-ivoire/10 bg-ivoire/[0.04] shadow-[0_30px_60px_-35px_rgba(0,0,0,0.9)] backdrop-blur;
+  }
+  .pastille {
+    @apply inline-flex items-center gap-1 rounded-full bg-laiton/15 px-2.5 py-0.5 text-xs font-semibold text-laiton;
+  }
+  .etiquette {
+    @apply text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-laiton;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
